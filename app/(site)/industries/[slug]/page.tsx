@@ -5,6 +5,7 @@ import { Band, RelatedLinks, SectionRenderer } from "@/components/site/section-r
 import { ClosingCta } from "@/components/site/closing-cta";
 import { findIndustry, industries } from "@/lib/content";
 import type { Block } from "@/lib/content";
+import { ogImages } from "@/lib/og";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -23,7 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description: industry.meta.description,
     keywords: industry.meta.keywords,
     alternates: { canonical: industry.path },
-    openGraph: { title: industry.meta.title, description: industry.meta.description, url: industry.path },
+    openGraph: { title: industry.meta.title, description: industry.meta.description, url: industry.path, images: ogImages },
   };
 }
 
