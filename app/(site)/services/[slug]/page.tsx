@@ -9,6 +9,7 @@ import { ClosingCta } from "@/components/site/closing-cta";
 import { ConfirmNote } from "@/components/site/confirm-note";
 import { JsonLd, serviceJsonLd } from "@/components/site/json-ld";
 import { corridors, findService, homeUsps, publishedCaseStudies, services } from "@/lib/content";
+import { ogImages } from "@/lib/og";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -27,7 +28,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description: service.meta.description,
     keywords: service.meta.keywords,
     alternates: { canonical: service.path },
-    openGraph: { title: service.meta.title, description: service.meta.description, url: service.path },
+    openGraph: { title: service.meta.title, description: service.meta.description, url: service.path, images: ogImages },
   };
 }
 

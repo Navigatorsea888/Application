@@ -5,6 +5,7 @@ import { Band, RelatedLinks, SectionRenderer } from "@/components/site/section-r
 import { ClosingCta } from "@/components/site/closing-cta";
 import { CorridorMap } from "@/components/site/corridor-map";
 import { corridors, corridorsLanding, findCorridor } from "@/lib/content";
+import { ogImages } from "@/lib/og";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -23,7 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description: corridor.meta.description,
     keywords: corridor.meta.keywords,
     alternates: { canonical: corridor.path },
-    openGraph: { title: corridor.meta.title, description: corridor.meta.description, url: corridor.path },
+    openGraph: { title: corridor.meta.title, description: corridor.meta.description, url: corridor.path, images: ogImages },
   };
 }
 
