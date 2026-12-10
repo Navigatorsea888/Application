@@ -16,7 +16,7 @@ export function SiteFooter() {
       <div className="container-page py-14 lg:py-16">
         <div className="grid gap-12 lg:grid-cols-[minmax(0,1.6fr)_repeat(4,minmax(0,1fr))] lg:gap-10">
           <div>
-            <Logo variant="light" />
+            <Logo variant="light" className="h-20" />
             <p className="mt-3 font-[family-name:var(--font-display)] text-sm font-medium text-gold-300">{company.tagline}</p>
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-ink-400">{company.descriptionShort}</p>
           </div>
