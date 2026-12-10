@@ -67,7 +67,7 @@ export function SiteHeader() {
       <UtilityBar />
 
       <div className="container-page flex h-[4.5rem] items-center justify-between gap-4">
-        <Logo />
+        <Logo className="h-14" />
 
         <nav ref={navRef} aria-label="Main" className="hidden items-center lg:flex">
           {mainMenu.map((item) =>

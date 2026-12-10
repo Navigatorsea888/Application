@@ -178,8 +178,9 @@ in `lib/content/navigation.ts` and add `hreflang` entries in `app/layout.tsx`.
       `contact_form_submitted`, `tracking_enquiry_submitted`, `phone_click`,
       `whatsapp_click`, `email_click`. Build the conversion funnel in PostHog from
       `$pageview` → `quote_request_submitted`.
-- [ ] Replace the drawn wordmark in `components/logo.tsx` with the official brand
-      artwork, and `app/icon.svg` / `app/apple-icon.svg` with the real favicon.
+- [x] Replace the drawn wordmark in `components/logo.tsx` with the official brand
+      artwork (`public/logo.svg`, `public/logo-reversed.svg`), and the favicon
+      (`app/icon.png` / `app/apple-icon.png`, the anchor from the logo).
 
 ## 6. Optional but worth doing
 
